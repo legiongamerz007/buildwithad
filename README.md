@@ -1,33 +1,43 @@
 # BuildWithAD
 
-Agency site — **https://buildwithad.dev**
+Studio site — **https://buildwithad.dev**
 
-Shopify stores, web apps, and AI development. Static HTML/CSS/JS, deployed via GitHub Pages.
+Positioning (2026 research): production **Shopify / commerce**, **AI ops automation**, and **Next.js MVPs** for US/UK DTC and product teams. EdTech and games appear as case-study proof, not equal homepage services.
 
-## Local preview
+## Local
 
 ```bash
 cd "/Volumes/Data/Personal Data/buildwithad"
-python3 -m http.server 8080
+npm install
+npm run dev
 ```
 
 ## Deploy
 
 ```bash
+npm run build
 git add -A && git commit -m "Your message" && git push origin main
 ```
 
-GitHub Pages rebuilds in 1–3 minutes on `main` → `buildwithad.dev`.
+GitHub Pages rebuilds from `main` → `buildwithad.dev`.
 
-## Structure
+## Routes
 
-| File | Purpose |
+| Path | Purpose |
 |------|---------|
-| `index.html` | Home — hero, services, featured work |
-| `portfolio.html` | All 24 Shopify projects (data in `portfolio-data.js`) |
-| `services.html` | Shopify, web, AI, MVPs |
-| `about.html` | Adeel / BuildWithAD story |
-| `contact.html` | Contact form (mailto) |
-| `styles.css` | Design system |
-| `main.js` | Nav, stats, form |
-| `assets/portfolio/` | Compressed store screenshots |
+| `/` | Hero, selected work, three offers |
+| `/work` | Case studies + Shopify gallery |
+| `/work/:slug` | Case detail |
+| `/services` | Productized offers + price floors |
+| `/process` | Engagement model |
+| `/about` | Adeel / counter to LinkedIn pigeonholing |
+| `/contact` | Mailto brief form |
+| `/prospects` | Local outreach demos (unchanged) |
+| `/giltlane` | Pitch materials (unchanged) |
+
+## Research
+
+Market notes and rebuild brief:
+
+- `reports/BuildWithAD market positioning.md`
+- `research_notes/BuildWithAD market positioning/`

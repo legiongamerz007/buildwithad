@@ -4,6 +4,16 @@ import { copyFileSync, mkdirSync } from "node:fs";
 import { resolve } from "node:path";
 
 const SPA_ROUTES = [
+  "work",
+  "work/shopify-commerce",
+  "work/glycorange",
+  "work/nexabelle-pharma",
+  "work/ai-ops-automation",
+  "work/edtech-delivery",
+  "services",
+  "about",
+  "process",
+  "contact",
   "giltlane",
   "giltlane/deck",
   "giltlane/sizzle",

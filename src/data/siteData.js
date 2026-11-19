@@ -1,191 +1,113 @@
-/** BuildWithAD — site content (services, products, ventures) */
+/** BuildWithAD — market-positioned site content (Nov 2026 research) */
 import { LINKEDIN_PROFILE } from "./linkedinProfile";
 
 export const SITE = {
   brand: "BuildWithAD",
   founder: LINKEDIN_PROFILE.fullName,
   role: LINKEDIN_PROFILE.headline,
-  tagline: LINKEDIN_PROFILE.summaryShort,
   location: LINKEDIN_PROFILE.location,
   email: LINKEDIN_PROFILE.email,
   phone: LINKEDIN_PROFILE.phone,
   linkedin: LINKEDIN_PROFILE.linkedinUrl,
   github: "https://github.com/legiongamerz007",
-  industry: LINKEDIN_PROFILE.industry,
   employer: "ARVO (Punjab Group)",
+  tagline:
+    "Production Shopify and AI systems for DTC and product teams — revenue, automation, reliability.",
+  heroLead:
+    "I build production Shopify and AI systems for DTC and product teams so they ship revenue, automation, and reliability — not demos.",
+  heroSub:
+    "Commerce · AI ops · product MVPs. Led by Adeel Ahmad — Associate Engineering Manager by day, studio lead by night. EdTech and interactive work sit as proof, not the pitch.",
+  ctaPrimary: "Book a scoped call",
+  ctaSecondary: "See selected work",
 };
 
-export const CLIENT_SERVICES = [
-  {
-    id: "lead-website",
-    icon: "Monitor",
-    title: "3-Day WhatsApp Lead Websites",
-    summary:
-      "Fast mobile websites for clinics, salons, dentists, real estate agents, and local businesses that need WhatsApp inquiries quickly.",
-    points: [
-      "Mobile landing page + services/pricing",
-      "WhatsApp CTA, Google Maps, inquiry form",
-      "Launch in 3-5 days",
-      "Starter: ₨75k / remote: $500+",
-    ],
-    accentColor: "from-[#34d399] to-[#38bdf8]",
-  },
+/** Three core offers + selective fourth — research floors */
+export const OFFERS = [
   {
     id: "shopify",
-    icon: "ShoppingBag",
-    title: "Shopify & E-commerce",
-    summary:
-      "Custom themes, store builds, and conversion-focused storefronts for DTC brands — 24+ projects shipped for US, UK, EU clients.",
-    points: [
-      "Theme design & Liquid development",
-      "Speed, SEO, and mobile UX",
-      "Catalog, checkout, and app integrations",
-      "24+ stores shipped globally",
+    flagship: true,
+    title: "Shopify & commerce systems",
+    bestFor:
+      "US/UK DTC brands that outgrew templates — conversion UX, apps, speed, and a senior builder who stays accountable.",
+    includes: [
+      "Theme customization hybrid (not throwaway theme installs)",
+      "Checkout, apps, and ops integrations",
+      "Performance, mobile UX, and handoff docs",
+      "Optional fractional retainer after launch",
     ],
-    accentColor: "from-[#ff4ecd] to-[#8b5cf6]",
-  },
-  {
-    id: "web",
-    icon: "Layers",
-    title: "Web & Mobile Applications",
-    summary:
-      "Production apps with Next.js, React Native, and APIs — from EdTech platforms to SaaS dashboards and PWAs.",
-    points: [
-      "Next.js / React dashboards & marketing sites",
-      "React Native iOS & Android",
-      "Auth, payments, databases at scale",
-      "Deployed on Vercel, Fly.io, AWS",
-    ],
-    accentColor: "from-[#8b5cf6] to-[#38bdf8]",
+    timeline: "Typically 2–6 weeks scoped",
+    price: "From $4,500",
+    retainer: "Retainers from $2,000/mo",
   },
   {
     id: "ai",
-    icon: "Sparkles",
-    title: "AI & Intelligent Automation",
-    summary:
-      "Chatbots, Jira/SDLC automation, document AI, and workflow agents — built from real internal tooling at ARVO.",
-    points: [
-      "Custom GPT / Groq-powered assistants",
-      "Jira → tasks, story points, QA automation",
-      "PDF & image analysis pipelines",
-      "Agentic SDLC for product teams",
+    flagship: false,
+    title: "AI ops & automation",
+    bestFor:
+      "Ops and product teams who need agents, support bots, or CRM/Shopify pipelines that run in production — not slideware.",
+    includes: [
+      "Scoped agents, RAG/FAQ, WhatsApp or voice flows",
+      "Jira / CRM / Shopify workflow automation",
+      "Build + retainer so systems stay owned",
+      "Clear acceptance criteria before kickoff",
     ],
-    accentColor: "from-[#38bdf8] to-[#34d399]",
+    timeline: "Kickoff build usually 2–5 weeks",
+    price: "From $3,000 kickoff",
+    retainer: "Retainers from $1,500/mo",
   },
   {
-    id: "games",
-    icon: "Gamepad2",
-    title: "Games & EdTech Experiences",
-    summary:
-      "Unity/HTML5 games, EdTech interactives, and metaverse prototypes — 7+ years in game dev and educational apps.",
-    points: [
-      "Unity & Unreal — mobile, AR, multiplayer",
-      "EdTech gamification (AEP, PGC Teacher App)",
-      "GDD → playable MVP pipelines",
-      "1,000+ game integrations at scale",
+    id: "mvp",
+    flagship: false,
+    title: "Product / Next.js MVP",
+    bestFor:
+      "Founders who need a fixed-scope launch: auth, data, deploy, and a first usable product — not endless discovery.",
+    includes: [
+      "Scoped PRD → shippable web product",
+      "Next.js / React Native when mobile matters",
+      "Hosting on Vercel, Fly.io, or similar",
+      "Handoff + 30-day bug window",
     ],
-    accentColor: "from-[#34d399] to-[#fbbf24]",
+    timeline: "Usually 4–8 weeks fixed scope",
+    price: "From $6,000",
+    retainer: null,
   },
   {
-    id: "cms",
-    icon: "GraduationCap",
-    title: "CMS & B2B Platforms",
-    summary:
-      "School management, academy portals, and enterprise admin systems — built for Pakistan, export-ready.",
-    points: [
-      "Admissions, fees, parent portals",
-      "Role-based admin dashboards",
-      "PGC-scale enterprise rollouts",
-      "White-label for agencies",
-    ],
-    accentColor: "from-[#fbbf24] to-[#ff4ecd]",
-  },
-  {
-    id: "consulting",
-    icon: "Users2",
-    title: "Engineering Leadership & PMO",
-    summary:
-      "Hands-on AEM/PMO support — delivery planning, team mentoring, architecture reviews, and fixed-price MVPs.",
-    points: [
-      "Agile delivery & sprint planning",
-      "Technical due diligence",
-      "MVP scoping & fixed-price quotes",
+    id: "fractional",
+    flagship: false,
+    selective: true,
+    title: "Fractional delivery leadership",
+    bestFor:
+      "Startups that need engineering accountability without a full-time hire — planning, mentoring, shipping cadence.",
+    includes: [
+      "Sprint / delivery rhythm with your team",
+      "Architecture reviews and risk calls",
       "Direct access — no account managers",
     ],
-    accentColor: "from-[#ff4ecd] to-[#38bdf8]",
+    timeline: "Retainer only",
+    price: "Scoped retainer",
+    retainer: null,
   },
 ];
 
-export const OWN_PRODUCTS = [
-  {
-    name: "Ship Lock",
-    tag: "Live · $19",
-    tagClass: "bg-green-500/10 text-green-400 border-green-500/30",
-    desc: "Payment kill-switch field manual for freelance builders — Vercel/GitHub/DNS leverage until paid.",
-    url: "/ship-lock/",
-    stack: "Gumroad · Field Manual",
-  },
-  {
-    name: "GlycoRange",
-    tag: "Live",
-    tagClass: "bg-green-500/10 text-green-400 border-green-500/30",
-    desc: "Diabetes tracker for Type 2 & prediabetes — glucose logging, AI lab reports, mobile app.",
-    url: "https://www.glycorange.com",
-    stack: "Next.js · Fly.io · Expo",
-  },
-  {
-    name: "GDDforge",
-    tag: "MVP",
-    tagClass: "bg-brand-purple/10 text-[#a78bfa] border-[#a78bfa]/30",
-    desc: "AI game design document generator — from idea to structured GDD in minutes.",
-    url: null,
-    stack: "Next.js · OpenAI · Lemon Squeezy",
-  },
-  {
-    name: "Playforge",
-    tag: "MVP",
-    tagClass: "bg-brand-purple/10 text-[#a78bfa] border-[#a78bfa]/30",
-    desc: "Turn GDDs into playable HTML5 game prototypes with AI iteration.",
-    url: null,
-    stack: "Next.js · Canvas / WebGL",
-  },
-  {
-    name: "Life Hub",
-    tag: "Building",
-    tagClass: "bg-brand-cyan/10 text-[#38bdf8] border-[#38bdf8]/30",
-    desc: "Personal & business command center — finance, ventures, leads, social, and goals in one place.",
-    url: null,
-    stack: "Next.js · SQLite",
-  },
-  {
-    name: "Nexabelle / GlowGuard",
-    tag: "Planning",
-    tagClass: "bg-brand-pink/10 text-brand-pink border-brand-pink/30",
-    desc: "Derma & beauty brand — sunblock and skincare, physical products with brother.",
-    url: null,
-    stack: "Shopify · PK market",
-  },
-  {
-    name: "FileDesk",
-    tag: "Planned",
-    tagClass: "bg-gray-500/10 text-gray-400 border-gray-500/30",
-    desc: "Privacy-first PDF & image tools — compress, convert, merge in the browser.",
-    url: null,
-    stack: "Next.js · WASM",
-  },
+export const PROOF_TAGS = [
+  "Shopify",
+  "AI agents",
+  "Next.js",
+  "EdTech",
+  "React Native",
+  "Unity",
+  "Automation",
 ];
 
 export const TECH_STACK = [
-  "Shopify",
+  "Shopify / Liquid",
   "Next.js",
-  "React Native",
-  "Unity",
-  "C#",
   "TypeScript",
-  "Jira",
+  "React Native",
   "Node.js",
-  "Fly.io",
+  "OpenAI / Groq",
+  "Unity",
   "Vercel",
-  "Groq",
-  "OpenAI",
+  "Fly.io",
+  "Jira",
 ];

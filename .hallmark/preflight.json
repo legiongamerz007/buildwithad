@@ -1,0 +1,8 @@
+{
+  "scanned": "2026-11-20",
+  "framework": "Vite + React 19 + react-router-dom + Tailwind v4",
+  "fonts": "Archivo (Google Fonts)",
+  "palette": "OKLCH tokens in src/index.css",
+  "motion": "CSS fade-up only; no framer-motion",
+  "designMd": "DESIGN.md"
+}

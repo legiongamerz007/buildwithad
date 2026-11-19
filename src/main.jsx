@@ -2,7 +2,14 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./index.css";
-import App from "./App.jsx";
+import Layout from "./components/site/Layout.jsx";
+import Home from "./pages/site/Home.jsx";
+import Work from "./pages/site/Work.jsx";
+import WorkDetail from "./pages/site/WorkDetail.jsx";
+import Services from "./pages/site/Services.jsx";
+import About from "./pages/site/About.jsx";
+import Process from "./pages/site/Process.jsx";
+import Contact from "./pages/site/Contact.jsx";
 import ProspectsIndex from "./pages/ProspectsIndex.jsx";
 import ProspectLandingRoute from "./pages/ProspectLandingRoute.jsx";
 import GiltlaneStudio from "./pages/giltlane/Studio.jsx";
@@ -15,7 +22,16 @@ createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<App />} />
+        <Route element={<Layout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/work" element={<Work />} />
+          <Route path="/work/:slug" element={<WorkDetail />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/process" element={<Process />} />
+          <Route path="/contact" element={<Contact />} />
+        </Route>
+
         <Route path="/prospects" element={<ProspectsIndex />} />
         <Route path="/prospects/:slug" element={<ProspectLandingRoute />} />
         <Route path="/giltlane" element={<GiltlaneStudio />} />
