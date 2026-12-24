@@ -1,18 +1,19 @@
 import { LEADERSHIP } from "../../data/career";
 import { SITE } from "../../data/siteData";
-import { ButtonLink, Closing } from "../../components/site/Bits";
+import { Band, ButtonLink, Closing } from "../../components/site/Bits";
 
 export default function About() {
   return (
     <>
-      <div className="site-shell pb-16 pt-10 md:pb-24 md:pt-16">
-        <h1 className="max-w-3xl text-4xl md:text-6xl">Hi, I'm Adeel</h1>
-        <div className="mt-8 grid gap-12 md:grid-cols-[1.9fr_1fr] md:gap-16">
+      <Band title="Hi, I'm Adeel">
+        <p>
+          My job is to make sure nothing stays stuck: not the project, not the team and not the bug
+          everyone is avoiding.
+        </p>
+      </Band>
+      <div className="site-shell section">
+        <div className="grid gap-12 md:grid-cols-[1.9fr_1fr] md:gap-16">
           <div className="max-w-2xl space-y-5 text-lg">
-            <p className="text-xl md:text-2xl">
-              I'm an engineering manager who still builds. My job is to make sure nothing stays stuck:
-              not the project, not the team and not the bug everyone is avoiding.
-            </p>
             <p>
               I started in 2016 making games, then moved through Android, AR and VR. Games teach you
               quickly that people will tap the one thing you didn't test. From there I became a lead
@@ -59,19 +60,19 @@ export default function About() {
         </div>
       </div>
 
-      <section className="bg-paper-2 py-16 md:py-24">
-        <div className="site-shell">
-          <h2 className="text-3xl md:text-4xl">How I keep work moving</h2>
+      <section className="dark-section">
+        <div className="site-shell section">
+          <h2 className="section-title">How I keep work moving</h2>
           <ul className="mt-10 grid gap-x-16 gap-y-10 md:grid-cols-2">
             {LEADERSHIP.map((l) => (
               <li key={l.title}>
                 <h3 className="text-xl">{l.title}</h3>
-                <p className="mt-3 text-ink-muted">{l.text}</p>
+                <p className="mt-2 opacity-80">{l.text}</p>
               </li>
             ))}
           </ul>
           <div className="mt-12">
-            <ButtonLink to="/experience">See my experience</ButtonLink>
+            <ButtonLink to="/experience" quiet>See my experience</ButtonLink>
           </div>
         </div>
       </section>

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { SITE } from "../../data/siteData";
+import { Band } from "../../components/site/Bits";
 
 export default function Contact() {
   const [name, setName] = useState("");
@@ -23,13 +24,11 @@ export default function Contact() {
   };
 
   return (
-    <div className="site-shell pb-16 pt-10 md:pb-24 md:pt-16">
-      <h1 className="max-w-3xl text-4xl md:text-6xl">Tell me what's going on</h1>
-      <p className="mt-6 max-w-xl text-xl text-ink-muted">
-        A stuck app, a new project or a role on your team. Two sentences is plenty.
-      </p>
-
-      <div className="mt-12 grid gap-14 md:grid-cols-[1.6fr_1fr] md:gap-16">
+    <>
+      <Band title="Say hello">
+        <p>A stuck app, a new project or a role on your team. Two sentences is plenty.</p>
+      </Band>
+      <div className="site-shell section grid gap-14 md:grid-cols-[1.6fr_1fr] md:gap-16">
         <form onSubmit={handleSubmit} className="space-y-6">
           <label className="block font-semibold">
             Your name
@@ -67,7 +66,7 @@ export default function Contact() {
             <a href={`mailto:${SITE.email}`} className="link mt-2 inline-block break-all">
               {SITE.email}
             </a>
-            <button type="button" onClick={copyEmail} aria-live="polite" className="mt-1 block py-2 text-sm text-ink-muted underline underline-offset-4 hover:text-accent">
+            <button type="button" onClick={copyEmail} aria-live="polite" className="mt-1 block py-2 text-sm text-ink-muted underline underline-offset-4 hover:text-ink">
               {copyState}
             </button>
           </div>
@@ -84,6 +83,6 @@ export default function Contact() {
           </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }

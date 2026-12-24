@@ -3,13 +3,13 @@ import { CASE_STUDIES } from "./caseStudies.js";
 /** Titles and descriptions, shared by the app and the static build. */
 export const PAGES = {
   "/": {
-    title: "BuildWithAD | I get AI-built apps ready for real users",
+    title: "Adeel Ahmad | Engineering manager who still builds",
     description:
-      "Adeel Ahmad is an engineering manager who still builds. He leads teams, clears what's stuck and gets web and mobile apps launched.",
+      "Engineering manager in Lahore with ten years of apps, games, stores and AI tools. He leads teams, clears what's stuck and still writes code.",
   },
   "/work": {
     title: "Work | BuildWithAD",
-    description: "Apps, stores and rescues by Adeel Ahmad, with what went wrong and what changed.",
+    description: "Mobile apps, games, stores and AI tools by Adeel Ahmad, from his day job, his clients and his own ideas.",
   },
   "/experience": {
     title: "Experience | Adeel Ahmad, Engineering Manager",

@@ -38,6 +38,7 @@ export const ROLES = [
     role: "Associate Engineering Manager",
     company: "ARVO, Punjab Group",
     dates: "August 2023 to now",
+    short: "2023 to now",
     text: "I manage engineers across frontend, backend, .NET and Python, and still do a good part of the system design.",
     points: [
       "Plan the roadmap with product owners and turn it into sprints the team can deliver",
@@ -50,6 +51,7 @@ export const ROLES = [
     role: "Technical Project Manager",
     company: "Tower Tech",
     dates: "August 2023 to December 2025, alongside ARVO",
+    short: "2023 to 2025",
     text: "I started as project lead and moved into technical project management, running mobile and game projects for clients.",
     points: [
       "Led a team of more than eight engineers, designers and testers",
@@ -61,6 +63,7 @@ export const ROLES = [
     role: "Senior Software Engineer, then Lead Engineer",
     company: "Tkxel",
     dates: "January 2022 to July 2023",
+    short: "2022 to 2023",
     text: "I was promoted to lead in under a year and took the team through a product launch.",
     points: [
       "Led engineering on a VR app that reached more than 10,000 active users",
@@ -71,6 +74,7 @@ export const ROLES = [
     role: "Software Engineer",
     company: "Broadstone, Study Smart and several game studios",
     dates: "2016 to early 2022",
+    short: "2016 to 2022",
     text: "Where I learned to ship. I built AR apps, Android learning apps, and multiplayer, 3D and casual games.",
     points: ["Took apps through testing, ads, in-app purchases and store release"],
   },
