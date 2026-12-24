@@ -2,7 +2,7 @@
 
 Studio site — **https://buildwithad.dev**
 
-Positioning (2026 research): production **Shopify / commerce**, **AI ops automation**, and **Next.js MVPs** for US/UK DTC and product teams. EdTech and games appear as case-study proof, not equal homepage services.
+Positioning (Dec 2026): **I get AI-built apps ready for real users.** Fix and launch AI-built apps, build web and mobile apps, automate repetitive jobs. Shopify, games and AR sit in one small "I've also built" section.
 
 ## Local
 
@@ -25,15 +25,15 @@ GitHub Pages rebuilds from `main` → `buildwithad.dev`.
 
 | Path | Purpose |
 |------|---------|
-| `/` | Hero, selected work, three offers |
-| `/work` | Case studies + Shopify gallery |
-| `/work/:slug` | Case detail |
-| `/services` | Productized offers + price floors |
-| `/process` | Engagement model |
-| `/about` | Adeel / counter to LinkedIn pigeonholing |
-| `/contact` | Mailto brief form |
-| `/prospects` | Local outreach demos (unchanged) |
-| `/giltlane` | Pitch materials (unchanged) |
+| `/` | Promise, before/after fixes, products, services |
+| `/work`, `/work/:slug` | Case studies (`src/data/caseStudies.js`) |
+| `/services` | Three services and how it works |
+| `/about` | Adeel's story |
+| `/contact` | Email form |
+| `/prospects/:slug` | Unlisted outreach previews, by link only. The full list shows in `npm run dev`. |
+| `/giltlane`, `/ship-lock` | Separate pitch pages (unchanged) |
+
+Page titles, descriptions and old-address redirects live in `src/data/pages.js`.
 
 ## Research
 

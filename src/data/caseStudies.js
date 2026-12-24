@@ -1,156 +1,122 @@
-/**
- * Featured case studies — outcome-first, honest metrics only.
- * Deep stories first; Shopify gallery is supporting proof.
- */
+/** Case studies. Every claim here should be checkable in the project itself. */
 export const CASE_STUDIES = [
   {
-    slug: "shopify-commerce",
-    title: "Shopify commerce for global DTC",
-    eyebrow: "Commerce",
-    filter: "commerce",
+    slug: "ai-app-rescue",
+    title: "Getting an AI-built app through real use",
+    label: "Client project, kept anonymous",
     summary:
-      "Twenty-four-plus storefronts and themes shipped for US, UK, and EU brands — jewelry, wellness, fashion, and specialty retail — with live URLs and conversion-minded UX.",
-    outcome:
-      "24+ Shopify projects · 14+ live stores · US / UK / EU / DE / NL clients",
-    constraint:
-      "Side-studio capacity with senior delivery standards — hybrid theme customization over blank-slate rewrites when that ships faster.",
-    decisions: [
-      "Prioritize mobile conversion paths and clear merchandising hierarchy",
-      "Ship maintainable Liquid/theme architecture clients can extend",
-      "Keep a visual gallery as proof density, not as the only story",
+      "A live-video AI product, mostly generated with an AI app builder. It looked finished. Then people started using it.",
+    facts: [
+      ["My part", "Fixes, billing, performance, mobile, deployment"],
+      ["Size", "About 360 changes in nine weeks"],
+      ["Built with", "React, TypeScript, Postgres, live video and voice APIs"],
     ],
-    stack: ["Shopify", "Liquid", "Theme customization"],
-    liveUrl: null,
-    gallery: [
+    sections: [
       {
-        name: "De Santis Jewelry",
-        url: "https://desantisjewelry.com",
-        image: "/assets/portfolio/desantis-jewelry.jpg",
-        region: "US",
+        title: "The problem",
+        text: "The screens were there and the demo worked. Under real use, sessions got stuck, the home screen could go blank and a retry could open a second paid video room.",
       },
       {
-        name: "Harmony Haven Pro",
-        url: "https://harmonyhavenpro.com",
-        image: "/assets/portfolio/harmony-haven.jpg",
-        region: "US",
+        title: "What I did",
+        text: "I worked through it one failure at a time: find the cause, fix it, then test it. I also set up plans and credits, capped the costly media calls per member, and moved the server code next to the database to cut waiting.",
       },
       {
-        name: "Save Earth Co",
-        url: "https://save-earth.co.uk",
-        image: "/assets/portfolio/save-earth.jpg",
-        region: "UK",
-      },
-      {
-        name: "Briggs & Olive",
-        url: "https://briggsandolive.com/",
-        image: "/assets/portfolio/briggs-olive.jpg",
-        region: "US",
-      },
-      {
-        name: "By Royale",
-        url: "https://byroyaleonline.com",
-        image: "/assets/portfolio/by-royale.jpg",
-        region: "US",
-      },
-      {
-        name: "Venamore",
-        url: "https://venamore.nl",
-        image: "/assets/portfolio/venamore.jpg",
-        region: "NL",
+        title: "What I'd tell another founder",
+        text: "You probably don't need a rewrite. Most of the trouble sits in the gaps between services: retries, timeouts and payments. Start there.",
       },
     ],
-    featured: true,
+    showFixes: true,
   },
   {
-    slug: "glycorange",
-    title: "GlycoRange — diabetes tracking product",
-    eyebrow: "Product",
-    filter: "apps",
+    slug: "desicoach",
+    title: "DesiCoach",
+    label: "My own product, in demo",
     summary:
-      "Own-IP health product: glucose logging, lab-report assistance, and a mobile path — proof that BuildWithAD ships full products, not only client storefronts.",
-    outcome: "Live product at glycorange.com · Next.js + mobile stack",
-    constraint:
-      "Health UX requires clarity over novelty; bilingual / regional needs matter for the audience.",
-    decisions: [
-      "Ship a usable logging core before feature sprawl",
-      "Pair web product with mobile direction (Expo)",
-      "Treat the live URL as the case study artefact",
+      "Nutritionists build a week of desi meals. Their clients follow it, tick it off and ask about the dawat on Saturday.",
+    facts: [
+      ["My part", "Everything: product, design, web, iOS, Android, API"],
+      ["Status", "Working demo on web and iOS. Android is catching up."],
+      ["Built with", "Next.js, Postgres, SwiftUI, Kotlin with Jetpack Compose"],
     ],
-    stack: ["Next.js", "Fly.io", "Expo"],
-    liveUrl: "https://www.glycorange.com",
-    gallery: [],
-    featured: true,
+    phones: [
+      { src: "/assets/work/desicoach-client.jpg", alt: "DesiCoach client app showing today's meals and calories" },
+      { src: "/assets/work/desicoach-coach.jpg", alt: "DesiCoach nutritionist app showing active clients and a to-do list" },
+    ],
+    morePhones: [
+      { src: "/assets/work/desicoach-plan.jpg", alt: "DesiCoach weekly meal plan" },
+      { src: "/assets/work/desicoach-builder.jpg", alt: "DesiCoach plan builder for nutritionists" },
+    ],
+    sections: [
+      {
+        title: "The problem",
+        text: "Many diet tools assume oats and chicken breast. Here, lunch is pulao, payment is JazzCash, and the plan lives in a chat thread.",
+      },
+      {
+        title: "What I built",
+        text: "One product with a side for nutritionists and a side for clients. Coaches build plans from local dishes, confirm payments and chat. Clients see today's meals, log weight and water, and share the plan as a PDF.",
+      },
+      {
+        title: "A choice I'm happy with",
+        text: "The website uses the same API as the phone apps. Anything the web can do, the apps can do too, without building it twice on the server.",
+      },
+    ],
   },
   {
     slug: "nexabelle-pharma",
-    title: "Nexabelle — DTC pharma with packaging QR",
-    eyebrow: "Commerce + product",
-    filter: "commerce",
+    title: "Nexabelle Pharma",
+    label: "Client project, live",
     summary:
-      "DTC storefront paired with permanent packaging QR architecture — physical product meets durable digital entry points and Pakistan payment realities.",
-    outcome: "Live DTC + QR packaging system",
-    constraint:
-      "Physical packaging commits you to URLs that must not rot; payments and trust UX are first-class.",
-    decisions: [
-      "Separate marketing site concerns from durable QR destinations",
-      "Design for scan → trust → purchase flow",
-      "Keep brand + commerce in one accountable build",
+      "A skincare store for Pakistan, with a code on every pack that customers scan to check it's genuine.",
+    liveUrl: "https://nexabellepharma.com",
+    image: { src: "/assets/work/nexabelle.jpg", alt: "Nexabelle Pharma online store home page" },
+    facts: [
+      ["My part", "Store, admin, API, iOS and Android staff apps"],
+      ["Status", "Store is live"],
+      ["Built with", "Next.js, Hono, Postgres, native iOS and Android"],
     ],
-    stack: ["Shopify", "QR architecture", "PK payments"],
-    liveUrl: null,
-    gallery: [],
-    featured: true,
+    sections: [
+      {
+        title: "The problem",
+        text: "Once a code is printed on a box, you can't change it. The page behind it still has to work years later, even if the website moves.",
+      },
+      {
+        title: "What I built",
+        text: "Each printed code points to a permanent address, and the team chooses where it leads. Around that sits a custom store with cash on delivery, order tracking and an admin area.",
+      },
+      {
+        title: "Behind the counter",
+        text: "Staff have their own iOS and Android apps for invoices, customers and new-order alerts, with different access for each role.",
+      },
+    ],
   },
   {
-    slug: "ai-ops-automation",
-    title: "AI-driven SDLC & ops automation",
-    eyebrow: "AI",
-    filter: "ai",
+    slug: "glycorange",
+    title: "GlycoRange",
+    label: "My own product, live on web",
     summary:
-      "Production-shaped automation: stakeholder notes into structured tasks, estimates, and QA artefacts — plus agent/chat systems for real workflows.",
-    outcome:
-      "Internal delivery automation with measured setup-time reduction (employer context) · agent prototypes for meetings and teaching",
-    constraint:
-      "Employer IP stays anonymized publicly; what transfers is the pattern — scoped agents with acceptance criteria.",
-    decisions: [
-      "Automate the boring handoffs first (notes → tickets → tests)",
-      "Prefer retainable systems over one-off demos",
-      "Ship with human review loops where risk is high",
+      "A free glucose log for people with type 2 diabetes or prediabetes. It works offline, in English and Urdu.",
+    liveUrl: "https://www.glycorange.com",
+    image: { src: "/assets/work/glycorange.jpg", alt: "GlycoRange home page with a glucose reading" },
+    facts: [
+      ["My part", "Everything: product, design, web, API, mobile"],
+      ["Status", "Web is live. The mobile app is in progress."],
+      ["Built with", "Next.js, Express, Expo"],
     ],
-    stack: ["LLM agents", "Jira", "Workflow automation"],
-    liveUrl: null,
-    gallery: [],
-    featured: true,
-  },
-  {
-    slug: "edtech-delivery",
-    title: "EdTech platforms & educational games",
-    eyebrow: "EdTech",
-    filter: "edtech",
-    summary:
-      "Delivery leadership and builds across educational products — multi-tenant campus systems, teacher ops, and shipped client games (US/DE) plus HTML5 interactive pipelines.",
-    outcome:
-      "Enterprise EdTech delivery at ARVO / Punjab Group · client Unity titles · interactive factories",
-    constraint:
-      "Institutional buyers care about reliability and rollout — not pitch decks.",
-    decisions: [
-      "Lead with delivery predictability for multi-team products",
-      "Keep games as vertical proof of interactive depth",
-      "Separate commercial offers from EdTech case proof",
+    sections: [
+      {
+        title: "The problem",
+        text: "Someone checking their sugar before breakfast wants to type one number and move on. A sign-up wall or a weak connection is enough to make them stop.",
+      },
+      {
+        title: "What I built",
+        text: "A log that saves on the device first, with streaks, charts and time in range. Lab reports can be read with AI help, and the web app is fully available in Urdu.",
+      },
+      {
+        title: "Where I drew the line",
+        text: "It's a wellness tracker, not medical advice, and it says so.",
+      },
     ],
-    stack: ["EdTech", "Unity", "Multi-tenant CMS"],
-    liveUrl: null,
-    gallery: [],
-    featured: false,
   },
-];
-
-export const FILTERS = [
-  { id: "all", label: "All" },
-  { id: "commerce", label: "Commerce" },
-  { id: "ai", label: "AI" },
-  { id: "edtech", label: "EdTech" },
-  { id: "apps", label: "Apps" },
 ];
 
 export function getCaseStudy(slug) {

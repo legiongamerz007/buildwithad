@@ -1,113 +1,118 @@
-/** BuildWithAD — market-positioned site content (Nov 2026 research) */
-import { LINKEDIN_PROFILE } from "./linkedinProfile";
+import { LINKEDIN_PROFILE } from "./linkedinProfile.js";
 
 export const SITE = {
   brand: "BuildWithAD",
   founder: LINKEDIN_PROFILE.fullName,
-  role: LINKEDIN_PROFILE.headline,
-  location: LINKEDIN_PROFILE.location,
+  location: "Lahore, Pakistan",
   email: LINKEDIN_PROFILE.email,
   phone: LINKEDIN_PROFILE.phone,
   linkedin: LINKEDIN_PROFILE.linkedinUrl,
   github: "https://github.com/legiongamerz007",
-  employer: "ARVO (Punjab Group)",
-  tagline:
-    "Production Shopify and AI systems for DTC and product teams — revenue, automation, reliability.",
-  heroLead:
-    "I build production Shopify and AI systems for DTC and product teams so they ship revenue, automation, and reliability — not demos.",
-  heroSub:
-    "Commerce · AI ops · product MVPs. Led by Adeel Ahmad — Associate Engineering Manager by day, studio lead by night. EdTech and interactive work sit as proof, not the pitch.",
-  ctaPrimary: "Book a scoped call",
-  ctaSecondary: "See selected work",
 };
 
-/** Three core offers + selective fourth — research floors */
-export const OFFERS = [
+/** Real problems from one anonymised client project. Keep the client unnamed. */
+export const FIXES = [
   {
-    id: "shopify",
-    flagship: true,
-    title: "Shopify & commerce systems",
-    bestFor:
-      "US/UK DTC brands that outgrew templates — conversion UX, apps, speed, and a senior builder who stays accountable.",
-    includes: [
-      "Theme customization hybrid (not throwaway theme installs)",
-      "Checkout, apps, and ops integrations",
-      "Performance, mobile UX, and handoff docs",
-      "Optional fractional retainer after launch",
-    ],
-    timeline: "Typically 2–6 weeks scoped",
-    price: "From $4,500",
-    retainer: "Retainers from $2,000/mo",
+    where: "Recording an answer",
+    before: "Stopped at the first long pause",
+    after: "Keeps the whole answer",
   },
   {
-    id: "ai",
-    flagship: false,
-    title: "AI ops & automation",
-    bestFor:
-      "Ops and product teams who need agents, support bots, or CRM/Shopify pipelines that run in production — not slideware.",
-    includes: [
-      "Scoped agents, RAG/FAQ, WhatsApp or voice flows",
-      "Jira / CRM / Shopify workflow automation",
-      "Build + retainer so systems stay owned",
-      "Clear acceptance criteria before kickoff",
-    ],
-    timeline: "Kickoff build usually 2–5 weeks",
-    price: "From $3,000 kickoff",
-    retainer: "Retainers from $1,500/mo",
+    where: "Starting a video call",
+    before: "Could open a second paid room",
+    after: "Opens one room, once",
   },
   {
-    id: "mvp",
-    flagship: false,
-    title: "Product / Next.js MVP",
-    bestFor:
-      "Founders who need a fixed-scope launch: auth, data, deploy, and a first usable product — not endless discovery.",
-    includes: [
-      "Scoped PRD → shippable web product",
-      "Next.js / React Native when mobile matters",
-      "Hosting on Vercel, Fly.io, or similar",
-      "Handoff + 30-day bug window",
-    ],
-    timeline: "Usually 4–8 weeks fixed scope",
-    price: "From $6,000",
-    retainer: null,
+    where: "Opening the home screen",
+    before: "Could stay blank when profile data was slow",
+    after: "Loads first, fills in the profile after",
   },
   {
-    id: "fractional",
-    flagship: false,
-    selective: true,
-    title: "Fractional delivery leadership",
-    bestFor:
-      "Startups that need engineering accountability without a full-time hire — planning, mentoring, shipping cadence.",
-    includes: [
-      "Sprint / delivery rhythm with your team",
-      "Architecture reviews and risk calls",
-      "Direct access — no account managers",
-    ],
-    timeline: "Retainer only",
-    price: "Scoped retainer",
-    retainer: null,
+    where: "Using plan credits",
+    before: "Showed zero and locked the Start button",
+    after: "Shows the right balance",
   },
 ];
 
-export const PROOF_TAGS = [
-  "Shopify",
-  "AI agents",
-  "Next.js",
-  "EdTech",
-  "React Native",
-  "Unity",
-  "Automation",
+export const SERVICES = [
+  {
+    id: "rescue",
+    title: "Fix and launch an AI-built app",
+    summary:
+      "You built it with Lovable, Cursor, Bolt or something similar, and now it breaks in ways you can't prompt your way out of.",
+    includes: [
+      "Crashes, blank screens and stuck states",
+      "Sign-in, payments and webhooks",
+      "Slow pages and runaway API costs",
+      "Hosting, domains and a deploy you can repeat",
+    ],
+    start: "Send me the link and the bug that annoys you most.",
+  },
+  {
+    id: "build",
+    title: "Build a web or mobile app",
+    summary:
+      "You have a clear idea and need someone to build the first real version, on the web, iOS, Android or all three.",
+    includes: [
+      "Web apps in Next.js and React",
+      "Native iOS and Android, or one shared Expo app",
+      "The API, database and admin screens behind them",
+      "Everything handed over in your own accounts",
+    ],
+    start: "Send me a paragraph, a sketch or a Figma link.",
+  },
+  {
+    id: "automate",
+    title: "Automate a repetitive job",
+    summary:
+      "Your team copies the same things between the same tools every week, and you'd like that to stop.",
+    includes: [
+      "Notes and forms turned into tasks or records",
+      "Assistants that answer from your own documents",
+      "Connections between your store, CRM and inbox",
+      "A person approves anything risky",
+    ],
+    start: "Describe the job as you'd explain it to a new hire.",
+  },
 ];
 
-export const TECH_STACK = [
-  "Shopify / Liquid",
-  "Next.js",
-  "TypeScript",
-  "React Native",
-  "Node.js",
-  "OpenAI / Groq",
-  "Unity",
-  "Vercel",
-  "Fly.io",
-  "Jira",
+export const STEPS = [
+  {
+    title: "You show me",
+    text: "A link, a repo or a screen recording. I look before I say anything about cost.",
+  },
+  {
+    title: "I write it down",
+    text: "What I'll do, what I won't, the price and the date. You agree before I start.",
+  },
+  {
+    title: "You see it early",
+    text: "You get working versions to click through as I go, so nothing is a surprise at the end.",
+  },
+  {
+    title: "You keep it all",
+    text: "Code, accounts and notes stay yours, written so another developer can pick them up.",
+  },
+];
+
+/** Only stores that were online when last checked (24 Dec 2026). */
+export const STORES = [
+  {
+    name: "Briggs & Olive",
+    note: "Home decor, US",
+    url: "https://briggsandolive.com/",
+    image: "/assets/work/store-briggs-olive.jpg",
+  },
+  {
+    name: "Beatface Cosmetics",
+    note: "Beauty, UK",
+    url: "https://www.beatfacecosmetics.co.uk/",
+    image: "/assets/work/store-beatface.jpg",
+  },
+  {
+    name: "D. KAZmetics",
+    note: "Beauty, US",
+    url: "https://dkazmetics.com/",
+    image: "/assets/work/store-dkazmetics.jpg",
+  },
 ];

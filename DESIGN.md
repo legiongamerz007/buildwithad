@@ -1,25 +1,16 @@
-# BuildWithAD design system
+# BuildWithAD design notes
 
-Locked after Nov 2026 market research rebuild.
+Updated Dec 2026.
 
-## Genre / theme
-
-- Genre: editorial
-- Theme: Grid-inspired (light sheet, exposed rhythm, one signal ink)
-- Accent: verdant green (`oklch(48% 0.14 145)`) — shipping / growth, not purple neon
-- Type: Archivo 400–800 only; display lowercase; no italic headers
-
-## Tokens
-
-See `src/index.css` `@theme` block: `--color-paper`, `--color-ink`, `--color-accent`, `--color-plate`, `--font-display`.
-
-## IA
-
-`/` · `/work` · `/work/:slug` · `/services` · `/process` · `/about` · `/contact`
+- **Look:** light sheet, dark ink, one green accent. Real product screenshots do the decorating.
+- **Type:** Archivo, headings slightly widened (`font-stretch: 108%`), sentence case.
+- **Tokens and components:** `src/index.css` (`@theme` and `@layer components`).
+- **Pages:** `/`, `/work`, `/work/:slug`, `/services`, `/about`, `/contact`
 
 ## Voice
 
-- One ICP in the hero (Shopify + AI for DTC/product teams)
-- Three productized USD offers; games/EdTech as work tags
-- Honest metrics only; no invented conversion percentages
-- CTA: book a scoped call
+- First person, plain words, like Adeel talking. No agency language.
+- One promise in the hero: AI-built app, ready for real users.
+- Only claims that can be checked in the project. Say when something is a demo or in progress.
+- The rescue client stays unnamed unless they give permission.
+- Link only to client stores that still open.
