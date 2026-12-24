@@ -1,5 +1,6 @@
+import { LEADERSHIP } from "../../data/career";
 import { SITE } from "../../data/siteData";
-import { Closing } from "../../components/site/Bits";
+import { ButtonLink, Closing } from "../../components/site/Bits";
 
 export default function About() {
   return (
@@ -9,22 +10,22 @@ export default function About() {
         <div className="mt-8 grid gap-12 md:grid-cols-[1.9fr_1fr] md:gap-16">
           <div className="max-w-2xl space-y-5 text-lg">
             <p className="text-xl md:text-2xl">
-              Engineering manager by day, builder by night. BuildWithAD is just me, so the person you
-              write to is the person who does the work.
+              I'm an engineering manager who still builds. My job is to make sure nothing stays stuck:
+              not the project, not the team and not the bug everyone is avoiding.
             </p>
             <p>
-              I started in 2019 with Android apps, then spent years on AR, VR and games in Unity.
-              Games teach you quickly that people will tap the one thing you didn't test.
+              I started in 2016 making games, then moved through Android, AR and VR. Games teach you
+              quickly that people will tap the one thing you didn't test. From there I became a lead
+              engineer, then a technical project manager, and now I manage engineers.
             </p>
             <p>
-              Later I moved into leading teams, and these days I manage engineers. I never stopped
-              building, though. Evenings go into web and mobile apps, including two health products of
-              my own.
+              I kept coding the whole way, because it makes me better at leading. I can tell a hard
+              problem from an unclear one, and I don't ask people for dates I wouldn't accept myself.
             </p>
             <p>
-              Lately I spend a lot of that time on apps that were built with AI. I use the same tools
-              myself and I like them. They're great at getting you to a demo. The part after that is
-              where I'm useful.
+              BuildWithAD is what I do outside that job. Here it's just me, so you get the manager who
+              plans the work and the engineer who does it. Lately that's often apps built with AI: great
+              at reaching a demo, less great at what comes after.
             </p>
           </div>
           <dl className="space-y-5">
@@ -57,6 +58,23 @@ export default function About() {
           </dl>
         </div>
       </div>
+
+      <section className="bg-paper-2 py-16 md:py-24">
+        <div className="site-shell">
+          <h2 className="text-3xl md:text-4xl">How I keep work moving</h2>
+          <ul className="mt-10 grid gap-x-16 gap-y-10 md:grid-cols-2">
+            {LEADERSHIP.map((l) => (
+              <li key={l.title}>
+                <h3 className="text-xl">{l.title}</h3>
+                <p className="mt-3 text-ink-muted">{l.text}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-12">
+            <ButtonLink to="/experience">See my experience</ButtonLink>
+          </div>
+        </div>
+      </section>
       <Closing />
     </>
   );

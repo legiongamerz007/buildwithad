@@ -5,6 +5,7 @@ import { PAGES } from "../../data/pages";
 
 const NAV = [
   { to: "/work", label: "Work" },
+  { to: "/experience", label: "Experience" },
   { to: "/services", label: "Services" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
@@ -35,13 +36,13 @@ export default function Layout() {
         <Link to="/" className="py-2 text-xl font-extrabold tracking-tight">
           buildwith<span className="text-accent">ad</span>
         </Link>
-        <nav className="-mx-2 flex text-[0.95rem]" aria-label="Main">
+        <nav className="-mx-1.5 flex text-[0.9rem] md:-mx-3 md:text-[0.95rem]" aria-label="Main">
           {NAV.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `px-2 py-2 md:px-3 ${isActive ? "font-semibold text-accent" : "hover:text-accent"}`
+                `px-1.5 py-2 md:px-3 ${isActive ? "font-semibold text-accent" : "hover:text-accent"}`
               }
             >
               {item.label}

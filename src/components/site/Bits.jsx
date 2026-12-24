@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FIXES, STORES } from "../../data/siteData";
+import { FIXES, SIDE_PROJECTS, STORES } from "../../data/siteData";
 
 export function ButtonLink({ to, children, quiet = false }) {
   return (
@@ -62,6 +62,42 @@ export function FixLog() {
   );
 }
 
+export function DayJobLink() {
+  return (
+    <section className="bg-paper-2">
+      <div className="site-shell grid items-center gap-6 py-14 md:grid-cols-[1.7fr_1fr] md:gap-16 md:py-20">
+        <div>
+          <h2 className="text-3xl md:text-4xl">My day job is a different story</h2>
+          <p className="mt-4 max-w-xl text-lg text-ink-muted">
+            There I lead engineers building AI agents, exam checking and campus systems. I keep that
+            separate from my own and client projects.
+          </p>
+        </div>
+        <div className="md:justify-self-end">
+          <ButtonLink to="/experience">See my experience</ButtonLink>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function SideProjects() {
+  return (
+    <section className="site-shell py-16 md:py-24">
+      <h2 className="text-3xl md:text-4xl">Smaller things and experiments</h2>
+      <ul className="mt-10 grid gap-x-16 gap-y-10 md:grid-cols-2">
+        {SIDE_PROJECTS.map((p) => (
+          <li key={p.name} className="border-t border-ink pt-5">
+            <h3 className="text-xl">{p.name}</h3>
+            <p className="mt-1 text-sm text-ink-muted">{p.status}</p>
+            <p className="mt-3">{p.text}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function AlsoBuilt() {
   return (
     <section id="also" className="site-shell py-16 md:py-24">
@@ -73,8 +109,8 @@ export function AlsoBuilt() {
             clients in the US, UK and Europe. Three that are open now are shown here.
           </p>
           <p>
-            <strong className="text-ink">Games.</strong> Unity titles for clients, and my own puzzle
-            and arcade games for web, iOS and Android.
+            <strong className="text-ink">Games.</strong> Unity games for clients, including a platformer
+            for a company in Germany and a maths game for a US team. Also my own puzzle and arcade games.
           </p>
           <p>
             <strong className="text-ink">AR and VR.</strong> Mobile AR apps and a VR app, from my
@@ -104,16 +140,20 @@ export function AlsoBuilt() {
   );
 }
 
-export function Closing() {
+export function Closing({
+  title = "What's the one bug you keep avoiding?",
+  text = "Send it over. I'll tell you honestly whether I can help, even if the answer is no.",
+  action = "Tell me about it",
+}) {
   return (
     <section className="bg-plate text-plate-ink">
       <div className="site-shell py-16 md:py-24">
-        <h2 className="max-w-2xl text-3xl md:text-5xl">What's the one bug you keep avoiding?</h2>
+        <h2 className="max-w-2xl text-3xl md:text-5xl">{title}</h2>
         <p className="mt-5 max-w-lg text-lg opacity-80">
-          Send it over. I'll tell you honestly whether I can help, even if the answer is no.
+          {text}
         </p>
         <Link to="/contact" className="btn btn-light mt-8">
-          Tell me about it
+          {action}
         </Link>
       </div>
     </section>

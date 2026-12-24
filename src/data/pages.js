@@ -5,19 +5,24 @@ export const PAGES = {
   "/": {
     title: "BuildWithAD | I get AI-built apps ready for real users",
     description:
-      "Adeel Ahmad fixes, finishes and launches web, iOS and Android apps for founders and small teams.",
+      "Adeel Ahmad is an engineering manager who still builds. He leads teams, clears what's stuck and gets web and mobile apps launched.",
   },
   "/work": {
     title: "Work | BuildWithAD",
     description: "Apps, stores and rescues by Adeel Ahmad, with what went wrong and what changed.",
   },
+  "/experience": {
+    title: "Experience | Adeel Ahmad, Engineering Manager",
+    description:
+      "Engineering manager, technical project manager and developer in Lahore. Ten years in software, four leading engineers.",
+  },
   "/services": {
     title: "Services | BuildWithAD",
-    description: "Fix and launch an AI-built app, build a web or mobile app, or automate a repetitive job.",
+    description: "Fix and launch an AI-built app, build a new one, automate a repetitive job, or lead your development team.",
   },
   "/about": {
     title: "About Adeel Ahmad | BuildWithAD",
-    description: "Engineering manager by day, builder by night. Web, iOS, Android and games from Lahore.",
+    description: "Engineering manager and hands-on builder in Lahore. How he leads teams and why he still codes.",
   },
   "/contact": {
     title: "Contact | BuildWithAD",
@@ -34,6 +39,7 @@ export const PAGES = {
 /** Old addresses that may still be linked from elsewhere. */
 export const REDIRECTS = {
   "/process": "/services",
+  "/work/ai-app-rescue": "/work",
   "/work/shopify-commerce": "/work",
   "/work/ai-ops-automation": "/work",
   "/work/edtech-delivery": "/work",

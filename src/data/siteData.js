@@ -10,7 +10,7 @@ export const SITE = {
   github: "https://github.com/legiongamerz007",
 };
 
-/** Real problems from one anonymised client project. Keep the client unnamed. */
+/** Real problems from client work. Never say which client they came from. */
 export const FIXES = [
   {
     where: "Recording an answer",
@@ -74,6 +74,19 @@ export const SERVICES = [
     ],
     start: "Describe the job as you'd explain it to a new hire.",
   },
+  {
+    id: "lead",
+    title: "Lead your development team",
+    summary:
+      "You have developers, but work keeps slipping and nobody can say why. I bring the plan, the technical calls and the follow-through.",
+    includes: [
+      "A plan with owners, priorities and dates",
+      "Architecture and code reviews",
+      "Mentoring, and help when someone is stuck",
+      "Plain updates for founders and clients",
+    ],
+    start: "Tell me who's on the team and what's late.",
+  },
 ];
 
 export const STEPS = [
@@ -114,5 +127,29 @@ export const STORES = [
     note: "Beauty, US",
     url: "https://dkazmetics.com/",
     image: "/assets/work/store-dkazmetics.jpg",
+  },
+];
+
+/** Smaller projects. Say plainly how far each one got. */
+export const SIDE_PROJECTS = [
+  {
+    name: "Hauz",
+    status: "Prototype",
+    text: "A water tank monitor for homes in Pakistan. A small sensor board tracks the level and quality, and can run the pump. I wrote the device code and the app.",
+  },
+  {
+    name: "ScanEdit",
+    status: "Prototype",
+    text: "QR codes you can point somewhere new after they're printed, with scan counts, accounts and billing.",
+  },
+  {
+    name: "Home network dashboard",
+    status: "Works on my own network",
+    text: "Finds every device on the Wi-Fi, works out what it probably is and shows when it was last online.",
+  },
+  {
+    name: "Talking 3D avatar",
+    status: "Experiment",
+    text: "A face in the browser that speaks with an AI voice, blinks and moves its lips in time.",
   },
 ];

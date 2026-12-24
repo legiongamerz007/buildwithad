@@ -1,31 +1,32 @@
 /** Case studies. Every claim here should be checkable in the project itself. */
 export const CASE_STUDIES = [
   {
-    slug: "ai-app-rescue",
-    title: "Getting an AI-built app through real use",
-    label: "Client project, kept anonymous",
+    slug: "interview-savvy",
+    title: "Interview Savvy",
+    label: "Client project, live. Shown with permission.",
     summary:
-      "A live-video AI product, mostly generated with an AI app builder. It looked finished. Then people started using it.",
+      "People rehearse job interviews out loud with an AI coach on video, then see what to work on next. I joined to get it ready for real members.",
+    liveUrl: "https://interviewsavvy.ai",
+    image: { src: "/assets/work/interview-savvy.jpg", alt: "Interview Savvy home page" },
     facts: [
-      ["My part", "Fixes, billing, performance, mobile, deployment"],
-      ["Size", "About 360 changes in nine weeks"],
-      ["Built with", "React, TypeScript, Postgres, live video and voice APIs"],
+      ["My part", "Product features, billing, reliability, mobile and launch"],
+      ["Team", "The client, another developer and me"],
+      ["Built with", "React, TypeScript, Postgres, live video and voice AI"],
     ],
     sections: [
       {
-        title: "The problem",
-        text: "The screens were there and the demo worked. Under real use, sessions got stuck, the home screen could go blank and a retry could open a second paid video room.",
+        title: "The job",
+        text: "Live video, voice, scoring, payments and bookings all have to work together while someone is nervous and talking. If one part stalls, the practice is ruined.",
       },
       {
-        title: "What I did",
-        text: "I worked through it one failure at a time: find the cause, fix it, then test it. I also set up plans and credits, capped the costly media calls per member, and moved the server code next to the database to cut waiting.",
+        title: "What I worked on",
+        text: "Video coaching sessions, plans and credits, bookings that join Google Meet, text messages, and reports for organizations. Plus a lot of the quiet work: retries, clear error messages, faster pages and phone layouts.",
       },
       {
         title: "What I'd tell another founder",
-        text: "You probably don't need a rewrite. Most of the trouble sits in the gaps between services: retries, timeouts and payments. Start there.",
+        text: "You probably don't need a rewrite. Most trouble sits in the gaps between services: retries, timeouts and payments. Start there.",
       },
     ],
-    showFixes: true,
   },
   {
     slug: "desicoach",
@@ -58,6 +59,37 @@ export const CASE_STUDIES = [
       {
         title: "A choice I'm happy with",
         text: "The website uses the same API as the phone apps. Anything the web can do, the apps can do too, without building it twice on the server.",
+      },
+    ],
+  },
+  {
+    slug: "meeting-agent",
+    title: "Meeting Agent",
+    label: "My own AI agent, working prototype",
+    summary:
+      "Put a phone in the middle of the table. It follows English, Urdu and Punjabi in the same conversation, and gives each person the minutes they need.",
+    image: {
+      src: "/assets/work/meeting-agent.jpg",
+      alt: "Meeting Agent transcript of a sample meeting, with speakers named and Urdu shown with its English translation",
+    },
+    imageNote: "The meeting shown is a made-up sample.",
+    facts: [
+      ["My part", "Everything: product, design, AI and web app"],
+      ["Status", "Working prototype for meetings in person"],
+      ["Built with", "Next.js, Gemini or Claude, live speech to text, offline voice matching"],
+    ],
+    sections: [
+      {
+        title: "The problem",
+        text: "Meetings in Lahore switch language halfway through a sentence. Most note takers lose the thread, and then everyone gets the same long summary that nobody reads.",
+      },
+      {
+        title: "What I built",
+        text: "The agent works out who is speaking, shows live captions, and keeps track of decisions, tasks, risks and open questions. It can read a photo of the whiteboard too. Afterwards, a developer gets developer notes and a manager gets dates.",
+      },
+      {
+        title: "How I keep it honest",
+        text: "Tasks can carry the person's original words, so you can check what was really said. The AI services can be swapped and compared on the same recording, so I'm not guessing which one is better.",
       },
     ],
   },

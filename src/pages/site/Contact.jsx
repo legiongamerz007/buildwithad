@@ -26,7 +26,7 @@ export default function Contact() {
     <div className="site-shell pb-16 pt-10 md:pb-24 md:pt-16">
       <h1 className="max-w-3xl text-4xl md:text-6xl">Tell me what's going on</h1>
       <p className="mt-6 max-w-xl text-xl text-ink-muted">
-        A link and two sentences is plenty. Messy is fine.
+        A stuck app, a new project or a role on your team. Two sentences is plenty.
       </p>
 
       <div className="mt-12 grid gap-14 md:grid-cols-[1.6fr_1fr] md:gap-16">

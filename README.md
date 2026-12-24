@@ -27,6 +27,7 @@ GitHub Pages rebuilds from `main` → `buildwithad.dev`.
 |------|---------|
 | `/` | Promise, before/after fixes, products, services |
 | `/work`, `/work/:slug` | Case studies (`src/data/caseStudies.js`) |
+| `/experience` | Career page for recruiters (`src/data/career.js`) |
 | `/services` | Three services and how it works |
 | `/about` | Adeel's story |
 | `/contact` | Email form |

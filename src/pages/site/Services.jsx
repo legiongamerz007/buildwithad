@@ -5,7 +5,7 @@ export default function Services() {
   return (
     <>
       <div className="site-shell pb-16 pt-10 md:pb-24 md:pt-16">
-        <h1 className="max-w-3xl text-4xl md:text-6xl">Three ways I can help</h1>
+        <h1 className="max-w-3xl text-4xl md:text-6xl">Four ways I can help</h1>
         <p className="mt-6 max-w-xl text-xl text-ink-muted">
           You work with me directly, from the first message to the launch.
         </p>

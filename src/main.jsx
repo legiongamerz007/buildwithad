@@ -17,6 +17,7 @@ import Work from "./pages/site/Work.jsx";
 import WorkDetail from "./pages/site/WorkDetail.jsx";
 import Services from "./pages/site/Services.jsx";
 import About from "./pages/site/About.jsx";
+import Experience from "./pages/site/Experience.jsx";
 import Contact from "./pages/site/Contact.jsx";
 import NotFound from "./pages/site/NotFound.jsx";
 import { REDIRECTS } from "./data/pages.js";
@@ -30,6 +31,7 @@ createRoot(document.getElementById("root")).render(
           <Route path="/" element={<Home />} />
           <Route path="/work" element={<Work />} />
           <Route path="/work/:slug" element={<WorkDetail />} />
+          <Route path="/experience" element={<Experience />} />
           <Route path="/services" element={<Services />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />

@@ -12,5 +12,6 @@ Updated Dec 2026.
 - First person, plain words, like Adeel talking. No agency language.
 - One promise in the hero: AI-built app, ready for real users.
 - Only claims that can be checked in the project. Say when something is a demo or in progress.
-- The rescue client stays unnamed unless they give permission.
+- Interview Savvy is shown with the client's permission. Never link the before/after list to a client.
+- ARVO work: shown with permission, always as team work. Screenshots use demo data only, never real students, staff or live systems.
 - Link only to client stores that still open.

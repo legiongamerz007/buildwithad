@@ -3,7 +3,7 @@ import { SERVICES } from "../../data/siteData";
 import { CASE_STUDIES } from "../../data/caseStudies";
 import { AlsoBuilt, ButtonLink, Closing, FixLog, Phone, StudyVisual } from "../../components/site/Bits";
 
-const products = CASE_STUDIES.filter((c) => c.slug !== "ai-app-rescue");
+const featured = CASE_STUDIES.slice(0, 4);
 const [clientApp, coachApp] = CASE_STUDIES.find((c) => c.slug === "desicoach").phones;
 
 export default function Home() {
@@ -17,8 +17,8 @@ export default function Home() {
               <span className="block text-accent">I get it ready for real users.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-ink-muted md:text-xl">
-              I'm Adeel, an engineer in Lahore. I fix, finish and launch web, iOS and Android apps for
-              founders and small teams.
+              I'm Adeel, an engineering manager in Lahore who still builds. I lead teams, clear what's
+              stuck, and get web and mobile apps launched.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink to="/contact">Tell me what's broken</ButtonLink>
@@ -37,21 +37,34 @@ export default function Home() {
       <section className="site-shell py-16 md:py-24">
         <h2 className="max-w-2xl text-3xl md:text-4xl">What the demo didn't show</h2>
         <p className="mt-4 max-w-xl text-lg text-ink-muted">
-          Four real problems from one AI-built app I worked on this autumn, and how each one behaves now.
+          Four real problems I've fixed in apps that looked finished, and how each one behaves now.
         </p>
         <div className="mt-10">
           <FixLog />
         </div>
-        <Link to="/work/ai-app-rescue" className="link mt-6 inline-block font-semibold">
-          Read how that project went
-        </Link>
+      </section>
+
+      <section className="bg-plate text-plate-ink">
+        <div className="site-shell grid gap-6 py-16 md:grid-cols-2 md:gap-16 md:py-24">
+          <h2 className="text-3xl md:text-4xl">I lead the team, and I can still fix the bug</h2>
+          <div className="space-y-4 text-lg opacity-90">
+            <p>
+              About ten years in software, as a developer, technical project manager and engineering
+              manager. I plan the work, make the technical calls and look after the people doing it.
+            </p>
+            <p>When something gets stuck, I don't just ask for an update. I open the code and help.</p>
+            <Link to="/experience" className="inline-block font-semibold underline underline-offset-4">
+              Hiring? See my experience
+            </Link>
+          </div>
+        </div>
       </section>
 
       <section className="bg-paper-2 py-16 md:py-24">
         <div className="site-shell">
-          <h2 className="text-3xl md:text-4xl">Things I've built from scratch</h2>
+          <h2 className="text-3xl md:text-4xl">Recent work</h2>
           <div className="mt-10 space-y-16 md:space-y-24">
-            {products.map((study) => (
+            {featured.map((study) => (
               <article key={study.slug} className="study">
                 <StudyVisual study={study} />
                 <div>
@@ -65,12 +78,15 @@ export default function Home() {
               </article>
             ))}
           </div>
+          <Link to="/work" className="link mt-14 inline-block font-semibold">
+            See all my work, including AI agents and experiments
+          </Link>
         </div>
       </section>
 
       <section className="site-shell py-16 md:py-24">
         <h2 className="text-3xl md:text-4xl">How I can help</h2>
-        <div className="mt-10 grid gap-10 md:grid-cols-3">
+        <div className="mt-10 grid gap-x-16 gap-y-10 md:grid-cols-2">
           {SERVICES.map((s) => (
             <div key={s.id}>
               <h3 className="text-xl">{s.title}</h3>

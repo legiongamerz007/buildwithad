@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { getCaseStudy } from "../../data/caseStudies";
-import { Closing, FixLog, Phone, StudyVisual } from "../../components/site/Bits";
+import { Closing, Phone, StudyVisual } from "../../components/site/Bits";
 import NotFound from "./NotFound";
 
 export default function WorkDetail() {
@@ -32,6 +32,7 @@ export default function WorkDetail() {
             ) : (
               <StudyVisual study={study} />
             )}
+            {study.imageNote && <p className="mt-3 text-sm text-ink-muted">{study.imageNote}</p>}
           </div>
         )}
 
@@ -54,12 +55,6 @@ export default function WorkDetail() {
           </div>
         </div>
 
-        {study.showFixes && (
-          <section className="mt-16">
-            <h2 className="mb-6 text-2xl">Before and now</h2>
-            <FixLog />
-          </section>
-        )}
       </article>
       <Closing />
     </>
